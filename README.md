@@ -112,18 +112,18 @@ open_to:     [Collaboration, DevOps automation, Platform engineering]
 
 <br/><br/>
 
-<img width="49%" src="./assets/streak.svg?v=95bb295c" alt="Contribution Streak" />
+<img width="49%" src="./assets/streak.svg?v=bbcb3a88" alt="Contribution Streak" />
 
 <br/><br/>
 
-<img width="98%" src="./assets/activity.svg?v=2c931eb1" alt="Contribution Activity" />
+<img width="98%" src="./assets/activity.svg?v=5725da37" alt="Contribution Activity" />
 
 </div>
 
 ### 🏆 Milestones
 
 <div align="center">
-<img width="98%" src="./assets/trophies.svg?v=7ef5ce2c" alt="Milestones" />
+<img width="98%" src="./assets/trophies.svg?v=927e2f96" alt="Milestones" />
 </div>
 
 ### 🐍 Watch My Contributions Get Eaten
@@ -146,14 +146,14 @@ open_to:     [Collaboration, DevOps automation, Platform engineering]
 <!-- PROJECTS:START -->
 | Project | What it does | Stack | ⭐ | Live |
 | :--- | :--- | :--- | :---: | :---: |
+| **[LectureLens](https://github.com/getsurajmittal/LectureLens)** | A youtube learning and revising assistant |  | 0 | — |
 | **[resume_parser](https://github.com/getsurajmittal/resume_parser)** | parses resume and matches provided skills and then tells the candidate match percentage | `Python` | 0 | — |
 | **[learn_ai](https://github.com/getsurajmittal/learn_ai)** | _No description yet._ | `Python` | 0 | — |
 | **[portfolio](https://github.com/getsurajmittal/portfolio)** | _No description yet._ | `JavaScript` `CSS` `HTML` | 0 | — |
 | **[portfolio-api](https://github.com/getsurajmittal/portfolio-api)** | _No description yet._ | `Python` | 0 | — |
 | **[reimbursements](https://github.com/getsurajmittal/reimbursements)** | _No description yet._ | `JavaScript` `PLpgSQL` `CSS` | 0 | — |
-| **[habit_tracker](https://github.com/getsurajmittal/habit_tracker)** | _No description yet._ | `JavaScript` `CSS` `HTML` | 0 | — |
 
-<sub>Most active right now: <a href="https://github.com/getsurajmittal/resume_parser">resume_parser</a></sub>
+<sub>Most active right now: <a href="https://github.com/getsurajmittal/LectureLens">LectureLens</a></sub>
 <!-- PROJECTS:END -->
 
 <img src="https://raw.githubusercontent.com/trinib/trinib/82213791fa9ff58d3ca768ddd6de2489ec23ffca/images/footer.svg" width="100%" alt="divider" />
@@ -165,13 +165,13 @@ open_to:     [Collaboration, DevOps automation, Platform engineering]
 
 <!--START_SECTION:activity-->
 
-1. ⬆️ Pushed 0 commits to [getsurajmittal/learn_ai](https://github.com/getsurajmittal/learn_ai) · 6d ago
-2. ⬆️ Pushed 0 commits to [getsurajmittal/learn_ai](https://github.com/getsurajmittal/learn_ai) · 7d ago
+1. ⬆️ Pushed 0 commits to [getsurajmittal/learn_ai](https://github.com/getsurajmittal/learn_ai) · 7d ago
+2. ⬆️ Pushed 0 commits to [getsurajmittal/learn_ai](https://github.com/getsurajmittal/learn_ai) · 8d ago
 3. ⬆️ Pushed 0 commits to [getsurajmittal/learn_ai](https://github.com/getsurajmittal/learn_ai) · 10d ago
 4. ⬆️ Pushed 0 commits to [getsurajmittal/portfolio](https://github.com/getsurajmittal/portfolio) · 10d ago
 5. ⬆️ Pushed 0 commits to [getsurajmittal/portfolio](https://github.com/getsurajmittal/portfolio) · 10d ago
-6. ⬆️ Pushed 0 commits to [getsurajmittal/portfolio](https://github.com/getsurajmittal/portfolio) · 10d ago
-7. ⬆️ Pushed 0 commits to [getsurajmittal/portfolio](https://github.com/getsurajmittal/portfolio) · 10d ago
+6. ⬆️ Pushed 0 commits to [getsurajmittal/portfolio](https://github.com/getsurajmittal/portfolio) · 11d ago
+7. ⬆️ Pushed 0 commits to [getsurajmittal/portfolio](https://github.com/getsurajmittal/portfolio) · 11d ago
 8. ⬆️ Pushed 0 commits to [getsurajmittal/portfolio](https://github.com/getsurajmittal/portfolio) · 21d ago
 9. ✨ Created a new branch in [getsurajmittal/portfolio-api](https://github.com/getsurajmittal/portfolio-api) · 21d ago
 10. ⬆️ Pushed 0 commits to [getsurajmittal/portfolio](https://github.com/getsurajmittal/portfolio) · 21d ago
