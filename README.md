@@ -116,7 +116,7 @@ open_to:     [Collaboration, DevOps automation, Platform engineering]
 
 <br/><br/>
 
-<img width="98%" src="./assets/activity.svg?v=04dbae2c" alt="Contribution Activity" />
+<img width="98%" src="./assets/activity.svg?v=3311b9d3" alt="Contribution Activity" />
 
 </div>
 
@@ -174,7 +174,7 @@ open_to:     [Collaboration, DevOps automation, Platform engineering]
 7. ⬆️ Pushed 0 commits to [getsurajmittal/portfolio](https://github.com/getsurajmittal/portfolio) · 18d ago
 8. ⬆️ Pushed 0 commits to [getsurajmittal/portfolio](https://github.com/getsurajmittal/portfolio) · 19d ago
 9. ⬆️ Pushed 0 commits to [getsurajmittal/portfolio](https://github.com/getsurajmittal/portfolio) · 19d ago
-10. ⬆️ Pushed 0 commits to [getsurajmittal/portfolio](https://github.com/getsurajmittal/portfolio) · 29d ago
+10. ⬆️ Pushed 0 commits to [getsurajmittal/portfolio](https://github.com/getsurajmittal/portfolio) · 1mo ago
 
 <!--END_SECTION:activity-->
 
