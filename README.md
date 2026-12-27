@@ -112,18 +112,18 @@ open_to:     [Collaboration, DevOps automation, Platform engineering]
 
 <br/><br/>
 
-<img width="49%" src="./assets/streak.svg?v=22423e1a" alt="Contribution Streak" />
+<img width="49%" src="./assets/streak.svg?v=5d0f26ec" alt="Contribution Streak" />
 
 <br/><br/>
 
-<img width="98%" src="./assets/activity.svg?v=b548e83a" alt="Contribution Activity" />
+<img width="98%" src="./assets/activity.svg?v=9d99ded7" alt="Contribution Activity" />
 
 </div>
 
 ### 🏆 Milestones
 
 <div align="center">
-<img width="98%" src="./assets/trophies.svg?v=34ccf995" alt="Milestones" />
+<img width="98%" src="./assets/trophies.svg?v=0cb93736" alt="Milestones" />
 </div>
 
 ### 🐍 Watch My Contributions Get Eaten
