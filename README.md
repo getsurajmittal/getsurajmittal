@@ -116,7 +116,7 @@ open_to:     [Collaboration, DevOps automation, Platform engineering]
 
 <br/><br/>
 
-<img width="98%" src="./assets/activity.svg?v=b3dc4b03" alt="Contribution Activity" />
+<img width="98%" src="./assets/activity.svg?v=78f5e7d1" alt="Contribution Activity" />
 
 </div>
 
@@ -168,13 +168,13 @@ open_to:     [Collaboration, DevOps automation, Platform engineering]
 1. ⬆️ Pushed 0 commits to [getsurajmittal/portfolio](https://github.com/getsurajmittal/portfolio) · 4d ago
 2. ⬆️ Pushed 0 commits to [getsurajmittal/LectureLens](https://github.com/getsurajmittal/LectureLens) · 5d ago
 3. ⬆️ Pushed 0 commits to [getsurajmittal/LectureLens](https://github.com/getsurajmittal/LectureLens) · 5d ago
-4. ⬆️ Pushed 0 commits to [getsurajmittal/learn_ai](https://github.com/getsurajmittal/learn_ai) · 18d ago
-5. ⬆️ Pushed 0 commits to [getsurajmittal/learn_ai](https://github.com/getsurajmittal/learn_ai) · 19d ago
+4. ⬆️ Pushed 0 commits to [getsurajmittal/learn_ai](https://github.com/getsurajmittal/learn_ai) · 19d ago
+5. ⬆️ Pushed 0 commits to [getsurajmittal/learn_ai](https://github.com/getsurajmittal/learn_ai) · 20d ago
 6. ⬆️ Pushed 0 commits to [getsurajmittal/learn_ai](https://github.com/getsurajmittal/learn_ai) · 22d ago
 7. ⬆️ Pushed 0 commits to [getsurajmittal/portfolio](https://github.com/getsurajmittal/portfolio) · 22d ago
 8. ⬆️ Pushed 0 commits to [getsurajmittal/portfolio](https://github.com/getsurajmittal/portfolio) · 22d ago
-9. ⬆️ Pushed 0 commits to [getsurajmittal/portfolio](https://github.com/getsurajmittal/portfolio) · 22d ago
-10. ⬆️ Pushed 0 commits to [getsurajmittal/portfolio](https://github.com/getsurajmittal/portfolio) · 22d ago
+9. ⬆️ Pushed 0 commits to [getsurajmittal/portfolio](https://github.com/getsurajmittal/portfolio) · 23d ago
+10. ⬆️ Pushed 0 commits to [getsurajmittal/portfolio](https://github.com/getsurajmittal/portfolio) · 23d ago
 
 <!--END_SECTION:activity-->
 
