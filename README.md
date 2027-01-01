@@ -116,7 +116,7 @@ open_to:     [Collaboration, DevOps automation, Platform engineering]
 
 <br/><br/>
 
-<img width="98%" src="./assets/activity.svg?v=9271335e" alt="Contribution Activity" />
+<img width="98%" src="./assets/activity.svg?v=510d02b1" alt="Contribution Activity" />
 
 </div>
 
